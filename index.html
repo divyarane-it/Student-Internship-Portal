@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InternHub | Student Internship Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">Intern<span>Hub.</span></div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#internships">Internships</a>
+        <a href="#applications">My Applications</a>
+    </nav>
+    <div class="profile">
+        <div class="avatar">S</div>
+        <span>Student</span>
+    </div>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="tagline">YOUR CAREER STARTS HERE</p>
+        <h1>Find Your Dream<br><span>Internship Today.</span></h1>
+        <p class="hero-text">Explore exciting internship opportunities, build your skills and take the first step towards your dream career.</p>
+        <a href="#internships" class="primary-btn">Explore Internships →</a>
+    </div>
+    <div class="hero-image">
+        <div class="hero-card">
+            <div class="hero-icon">🎯</div>
+            <h3>Your Future Starts Here</h3>
+            <p>Discover opportunities and grow your career.</p>
+            <div class="progress"><div></div></div>
+            <small>Ready to get started?</small>
+        </div>
+    </div>
+</section>
+
+<section class="stats">
+    <div class="stat-card">
+        <h2 id="totalJobs">8</h2>
+        <p>Available Internships</p>
+    </div>
+    <div class="stat-card">
+        <h2 id="totalApplications">0</h2>
+        <p>My Applications</p>
+    </div>
+    <div class="stat-card">
+        <h2 id="pendingApplications">0</h2>
+        <p>Pending Applications</p>
+    </div>
+</section>
+
+<section class="internship-section" id="internships">
+    <div class="section-heading">
+        <div>
+            <p class="section-label">OPPORTUNITIES</p>
+            <h2>Explore Internships</h2>
+            <p>Find the perfect opportunity to learn and grow.</p>
+        </div>
+    </div>
+
+    <div class="filters">
+        <input type="text" id="searchInput" placeholder="🔍 Search job title or company...">
+
+        <select id="categoryFilter">
+            <option value="All">All Categories</option>
+            <option value="Web Development">Web Development</option>
+            <option value="Data Science">Data Science</option>
+            <option value="UI/UX Design">UI/UX Design</option>
+            <option value="Marketing">Marketing</option>
+            <option value="Python">Python</option>
+        </select>
+    </div>
+
+    <div class="job-grid" id="jobGrid"></div>
+</section>
+
+<section class="applications-section" id="applications">
+    <div class="section-heading">
+        <div>
+            <p class="section-label">YOUR ACTIVITY</p>
+            <h2>My Applications</h2>
+            <p>Keep track of your internship applications.</p>
+        </div>
+    </div>
+
+    <div class="application-list" id="applicationList"></div>
+</section>
+
+<footer>
+    <h2>Intern<span>Hub.</span></h2>
+    <p>Connecting students with opportunities.</p>
+    <p class="copyright">© 2026 InternHub. All rights reserved.</p>
+</footer>
+
+<div class="modal" id="jobModal">
+    <div class="modal-content">
+        <button class="close-btn" id="closeModal">×</button>
+        <div id="modalDetails"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
